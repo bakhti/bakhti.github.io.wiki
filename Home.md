@@ -1,5 +1,4 @@
 ![Me](http://bakhti.github.io/images/bakhti.png)
-Welcome to the bakhti.github.io wiki!
 
 ### Contents
 * [[Reading emacs documentation on a tablet]]

@@ -1,11 +1,13 @@
 #+TITLE: Reading emacs documentation on a tablet
-* Reading emacs documentation on a tablet
+
 Sometimes, when I'm in a middle of some important task, and I need to check something in documentation,
 I find something interesting I didn't know about before, so I catch myself thinking that I should go
 through this part from the start to the end later. Then, on my way to anywhere, I think that it would be
 good to have that part of documentation on my tablet.\\
+
 I knew there is a way to export emacs info documentation to e-book format, I just wasn't sure how
 to do that. It turned out to be a pretty simpe task, so here is how I do it now.\\
+
 Since we need a source (texi) of info files, lets get a source of emacs. I use Ubuntu with ~ppa:ubuntu-elisp/ppa~
 for emacs, so getting its source files is easy as:
 
@@ -28,5 +30,6 @@ ebook-convert eshell.html .epub --authors "John Wiegley & Aidan Gauland"
 #+END_SRC
 
 This tool has many features and different options described in online [[http://manual.calibre-ebook.com/conversion.html][Manual]] page.\\
+
 So now I have ~eshell.epub~ I can put into my tablet and read in any e-book reader application.
 
